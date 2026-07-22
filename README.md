@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./assets/terminal-header.svg?v=5" alt="Bohyun Choi terminal profile header" width="100%" />
+  <img src="./assets/terminal-header.svg?v=7" alt="Bohyun Choi terminal profile header" width="100%" />
 </div>
 
 <p align="center">
@@ -27,7 +27,7 @@
 ## Certification Wall
 
 <p>
-  <img src="https://img.shields.io/badge/verified_badges-21-38f8b7?style=flat-square&labelColor=101820" alt="21 verified badges" />
+  <img src="https://img.shields.io/badge/verified_badges-24-38f8b7?style=flat-square&labelColor=101820" alt="24 verified badges" />
   <img src="https://img.shields.io/badge/groups-CNCF_%2F_AWS_%2F_HashiCorp_%2F_Microsoft-53d8ff?style=flat-square&labelColor=101820" alt="Credential groups" />
 </p>
 
@@ -40,6 +40,9 @@
   <a href="https://www.credly.com/users/bohyun-choi.35df1eae/badges/credly"><img src="./assets/certifications/cks-certified-kubernetes-security-specialist.png?v=2" width="84" alt="CKS: Certified Kubernetes Security Specialist" /></a>
   <a href="https://www.credly.com/users/bohyun-choi.35df1eae/badges/credly"><img src="./assets/certifications/kcna-kubernetes-cloud-native-associate.png?v=2" width="84" alt="KCNA: Kubernetes and Cloud Native Associate" /></a>
   <a href="https://www.credly.com/users/bohyun-choi.35df1eae/badges/credly"><img src="./assets/certifications/kcsa-kubernetes-cloud-native-security-associate.png?v=2" width="84" alt="KCSA: Kubernetes and Cloud Native Security Associate" /></a>
+  <a href="https://www.credly.com/users/bohyun-choi.35df1eae/badges/credly"><img src="./assets/certifications/kca-kyverno-certified-associate.png" width="84" alt="KCA: Kyverno Certified Associate" /></a>
+  <a href="https://www.credly.com/users/bohyun-choi.35df1eae/badges/credly"><img src="./assets/certifications/cba-certified-backstage-associate.png" width="84" alt="CBA: Certified Backstage Associate" /></a>
+  <a href="https://www.credly.com/users/bohyun-choi.35df1eae/badges/credly"><img src="./assets/certifications/otca-opentelemetry-certified-associate.png" width="84" alt="OTCA: OpenTelemetry Certified Associate" /></a>
   <a href="https://www.credly.com/users/bohyun-choi.35df1eae/badges/credly"><img src="./assets/certifications/capa-certified-argo-project-associate.png" width="84" alt="CAPA: Certified Argo Project Associate" /></a>
   <a href="https://www.credly.com/users/bohyun-choi.35df1eae/badges/credly"><img src="./assets/certifications/cgoa-certified-gitops-associate.png" width="84" alt="CGOA: Certified GitOps Associate" /></a>
   <a href="https://www.credly.com/users/bohyun-choi.35df1eae/badges/credly"><img src="./assets/certifications/cca-cilium-certified-associate.png" width="84" alt="CCA: Cilium Certified Associate" /></a>
@@ -57,7 +60,7 @@
   <a href="https://www.credly.com/users/bohyun-choi.35df1eae/badges/credly"><img src="./assets/certifications/aws-certified-sysops-administrator-associate.png" width="84" alt="AWS Certified SysOps Administrator - Associate" /></a>
   <a href="https://www.credly.com/users/bohyun-choi.35df1eae/badges/credly"><img src="./assets/certifications/aws-certified-cloud-practitioner.png" width="84" alt="AWS Certified Cloud Practitioner" /></a>
   <a href="https://www.credly.com/users/bohyun-choi.35df1eae/badges/credly"><img src="./assets/certifications/aws-certified-ai-practitioner.png" width="84" alt="AWS Certified AI Practitioner" /></a>
-  <a href="https://www.credly.com/users/bohyun-choi.35df1eae/badges/credly"><img src="./assets/certifications/aws-educate-machine-learning-foundations.png" width="84" alt="AWS Educate Machine Learning Foundations - Training Badge" /></a>
+  <a href="https://www.credly.com/users/bohyun-choi.35df1eae/badges/credly"><img src="./assets/certifications/aws-certification-localization-sme-foundational.png" width="84" alt="AWS Certification Localization SME - Foundational" /></a>
 </p>
 
 ### HashiCorp / Microsoft
