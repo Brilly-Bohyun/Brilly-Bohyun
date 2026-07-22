@@ -209,7 +209,11 @@
 
 ## GitHub Stats
 
-<p>
-  <img src="https://github-readme-stats.vercel.app/api?username=Brilly-Bohyun&show_icons=true&hide_border=true&bg_color=0d1117&title_color=38f8b7&text_color=c9d1d9&icon_color=53d8ff" alt="Bohyun Choi GitHub stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Brilly-Bohyun&layout=compact&hide_border=true&bg_color=0d1117&title_color=38f8b7&text_color=c9d1d9" alt="Bohyun Choi top languages" />
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Brilly-Bohyun&amp;theme=github_dark" alt="Bohyun Choi GitHub profile details" width="100%" />
+</p>
+
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Brilly-Bohyun&amp;theme=github_dark" alt="Bohyun Choi repositories per language" width="49%" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Brilly-Bohyun&amp;theme=github_dark" alt="Bohyun Choi most committed languages" width="49%" />
 </p>
