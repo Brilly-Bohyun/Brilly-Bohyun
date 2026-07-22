@@ -210,10 +210,9 @@
 ## GitHub Stats
 
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Brilly-Bohyun&amp;theme=github_dark" alt="Bohyun Choi GitHub profile details" width="100%" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Brilly-Bohyun&amp;theme=github-dark&amp;hide_border=true&amp;bg_color=0d1117&amp;color=38f8b7&amp;line=53d8ff&amp;point=ffd166" alt="Bohyun Choi GitHub contribution activity graph" width="100%" />
 </p>
 
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Brilly-Bohyun&amp;theme=github_dark" alt="Bohyun Choi repositories per language" width="49%" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Brilly-Bohyun&amp;theme=github_dark" alt="Bohyun Choi most committed languages" width="49%" />
+  <img src="https://streak-stats.demolab.com?user=Brilly-Bohyun&amp;theme=github-dark-blue&amp;hide_border=true&amp;background=0d1117&amp;stroke=24484d&amp;ring=38f8b7&amp;fire=ffd166&amp;currStreakLabel=53d8ff" alt="Bohyun Choi GitHub streak stats" width="49%" />
 </p>
