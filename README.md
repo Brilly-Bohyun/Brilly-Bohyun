@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./assets/terminal-header.svg?v=8" alt="Bohyun Choi terminal profile header" width="100%" />
+  <img src="./assets/terminal-header.svg?v=9" alt="Bohyun Choi terminal profile header" width="100%" />
 </div>
 
 <p align="center">
@@ -27,7 +27,7 @@
 ## Certification Wall
 
 <p>
-  <img src="https://img.shields.io/badge/verified_badges-25-38f8b7?style=flat-square&labelColor=101820" alt="25 verified badges" />
+  <img src="https://img.shields.io/badge/verified_badges-26-38f8b7?style=flat-square&labelColor=101820" alt="26 verified badges" />
   <img src="https://img.shields.io/badge/groups-CNCF_%2F_AWS_%2F_HashiCorp_%2F_Microsoft-53d8ff?style=flat-square&labelColor=101820" alt="Credential groups" />
 </p>
 
@@ -36,6 +36,7 @@
 <p>
   <a href="https://www.credly.com/users/bohyun-choi.35df1eae/badges/credly"><img src="./assets/certifications/kubestronaut.png?v=4" width="84" alt="Kubestronaut" /></a>
   <a href="https://www.credly.com/users/bohyun-choi.35df1eae/badges/credly"><img src="./assets/certifications/cka-certified-kubernetes-administrator.png" width="84" alt="CKA: Certified Kubernetes Administrator" /></a>
+  <a href="https://www.credly.com/users/bohyun-choi.35df1eae/badges/credly"><img src="./assets/certifications/lfcs-linux-foundation-certified-systems-administrator.png" width="84" alt="LFCS: Linux Foundation Certified Systems Administrator" /></a>
   <a href="https://www.credly.com/users/bohyun-choi.35df1eae/badges/credly"><img src="./assets/certifications/ckad-certified-kubernetes-application-developer.png" width="84" alt="CKAD: Certified Kubernetes Application Developer" /></a>
   <a href="https://www.credly.com/users/bohyun-choi.35df1eae/badges/credly"><img src="./assets/certifications/cks-certified-kubernetes-security-specialist.png?v=2" width="84" alt="CKS: Certified Kubernetes Security Specialist" /></a>
   <a href="https://www.credly.com/users/bohyun-choi.35df1eae/badges/credly"><img src="./assets/certifications/kcna-kubernetes-cloud-native-associate.png?v=2" width="84" alt="KCNA: Kubernetes and Cloud Native Associate" /></a>
