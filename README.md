@@ -36,11 +36,11 @@
 <p>
   <a href="https://www.credly.com/users/bohyun-choi.35df1eae/badges/credly"><img src="./assets/certifications/kubestronaut.png?v=4" width="84" alt="Kubestronaut" /></a>
   <a href="https://www.credly.com/users/bohyun-choi.35df1eae/badges/credly"><img src="./assets/certifications/cka-certified-kubernetes-administrator.png" width="84" alt="CKA: Certified Kubernetes Administrator" /></a>
-  <a href="https://www.credly.com/users/bohyun-choi.35df1eae/badges/credly"><img src="./assets/certifications/lfcs-linux-foundation-certified-systems-administrator.png" width="84" alt="LFCS: Linux Foundation Certified Systems Administrator" /></a>
   <a href="https://www.credly.com/users/bohyun-choi.35df1eae/badges/credly"><img src="./assets/certifications/ckad-certified-kubernetes-application-developer.png" width="84" alt="CKAD: Certified Kubernetes Application Developer" /></a>
   <a href="https://www.credly.com/users/bohyun-choi.35df1eae/badges/credly"><img src="./assets/certifications/cks-certified-kubernetes-security-specialist.png?v=2" width="84" alt="CKS: Certified Kubernetes Security Specialist" /></a>
   <a href="https://www.credly.com/users/bohyun-choi.35df1eae/badges/credly"><img src="./assets/certifications/kcna-kubernetes-cloud-native-associate.png?v=2" width="84" alt="KCNA: Kubernetes and Cloud Native Associate" /></a>
   <a href="https://www.credly.com/users/bohyun-choi.35df1eae/badges/credly"><img src="./assets/certifications/kcsa-kubernetes-cloud-native-security-associate.png?v=2" width="84" alt="KCSA: Kubernetes and Cloud Native Security Associate" /></a>
+  <a href="https://www.credly.com/users/bohyun-choi.35df1eae/badges/credly"><img src="./assets/certifications/lfcs-linux-foundation-certified-systems-administrator.png" width="84" alt="LFCS: Linux Foundation Certified Systems Administrator" /></a>
   <a href="https://www.credly.com/users/bohyun-choi.35df1eae/badges/credly"><img src="./assets/certifications/kca-kyverno-certified-associate.png" width="84" alt="KCA: Kyverno Certified Associate" /></a>
   <a href="https://www.credly.com/users/bohyun-choi.35df1eae/badges/credly"><img src="./assets/certifications/ica-istio-certified-associate.png" width="84" alt="ICA: Istio Certified Associate" /></a>
   <a href="https://www.credly.com/users/bohyun-choi.35df1eae/badges/credly"><img src="./assets/certifications/cba-certified-backstage-associate.png" width="84" alt="CBA: Certified Backstage Associate" /></a>
