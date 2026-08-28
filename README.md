@@ -49,7 +49,7 @@
   <a href="https://www.credly.com/users/bohyun-choi.35df1eae/badges/credly"><img src="./assets/certifications/cgoa-certified-gitops-associate.png" width="84" alt="CGOA: Certified GitOps Associate" /></a>
   <a href="https://www.credly.com/users/bohyun-choi.35df1eae/badges/credly"><img src="./assets/certifications/cca-cilium-certified-associate.png" width="84" alt="CCA: Cilium Certified Associate" /></a>
   <a href="https://www.credly.com/users/bohyun-choi.35df1eae/badges/credly"><img src="./assets/certifications/cnpa-cloud-native-platform-engineering-associate.png" width="84" alt="CNPA: Certified Cloud Native Platform Engineering Associate" /></a>
-  <a href="https://www.credly.com/users/bohyun-choi.35df1eae/badges/credly"><img src="./assets/certifications/cnpe-certified-cloud-native-platform-engineer.png?v=2" width="84" alt="CNPE: Certified Cloud Native Platform Engineer" /></a>
+  <a href="https://www.credly.com/users/bohyun-choi.35df1eae/badges/credly"><img src="./assets/certifications/cnpe-certified-cloud-native-platform-engineer-transparent.png" width="84" alt="CNPE: Certified Cloud Native Platform Engineer" /></a>
   <a href="https://www.credly.com/users/bohyun-choi.35df1eae/badges/credly"><img src="./assets/certifications/pca-prometheus-certified-associate.png" width="84" alt="PCA: Prometheus Certified Associate" /></a>
   <a href="https://www.credly.com/users/bohyun-choi.35df1eae/badges/credly"><img src="./assets/certifications/speaker-oss-elc-na-2026.png" width="84" alt="Speaker: OSS + ELC North America 2026" /></a>
 </p>
