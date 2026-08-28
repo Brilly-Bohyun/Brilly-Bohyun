@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./assets/terminal-header.svg?v=9" alt="Bohyun Choi terminal profile header" width="100%" />
+  <img src="./assets/terminal-header.svg?v=10" alt="Bohyun Choi terminal profile header" width="100%" />
 </div>
 
 <p align="center">
@@ -27,7 +27,7 @@
 ## Certification Wall
 
 <p>
-  <img src="https://img.shields.io/badge/verified_badges-26-38f8b7?style=flat-square&labelColor=101820" alt="26 verified badges" />
+  <img src="https://img.shields.io/badge/verified_badges-27-38f8b7?style=flat-square&labelColor=101820" alt="27 verified badges" />
   <img src="https://img.shields.io/badge/groups-CNCF_%2F_AWS_%2F_HashiCorp_%2F_Microsoft-53d8ff?style=flat-square&labelColor=101820" alt="Credential groups" />
 </p>
 
@@ -49,6 +49,7 @@
   <a href="https://www.credly.com/users/bohyun-choi.35df1eae/badges/credly"><img src="./assets/certifications/cgoa-certified-gitops-associate.png" width="84" alt="CGOA: Certified GitOps Associate" /></a>
   <a href="https://www.credly.com/users/bohyun-choi.35df1eae/badges/credly"><img src="./assets/certifications/cca-cilium-certified-associate.png" width="84" alt="CCA: Cilium Certified Associate" /></a>
   <a href="https://www.credly.com/users/bohyun-choi.35df1eae/badges/credly"><img src="./assets/certifications/cnpa-cloud-native-platform-engineering-associate.png" width="84" alt="CNPA: Certified Cloud Native Platform Engineering Associate" /></a>
+  <a href="https://www.credly.com/users/bohyun-choi.35df1eae/badges/credly"><img src="./assets/certifications/cnpe-certified-cloud-native-platform-engineer.png" width="84" alt="CNPE: Certified Cloud Native Platform Engineer" /></a>
   <a href="https://www.credly.com/users/bohyun-choi.35df1eae/badges/credly"><img src="./assets/certifications/pca-prometheus-certified-associate.png" width="84" alt="PCA: Prometheus Certified Associate" /></a>
   <a href="https://www.credly.com/users/bohyun-choi.35df1eae/badges/credly"><img src="./assets/certifications/speaker-oss-elc-na-2026.png" width="84" alt="Speaker: OSS + ELC North America 2026" /></a>
 </p>
