@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./assets/terminal-header.svg?v=10" alt="Bohyun Choi terminal profile header" width="100%" />
+  <img src="./assets/terminal-header.svg?v=11" alt="Bohyun Choi terminal profile header" width="100%" />
 </div>
 
 <p align="center">
@@ -27,13 +27,14 @@
 ## Certification Wall
 
 <p>
-  <img src="https://img.shields.io/badge/verified_badges-27-38f8b7?style=flat-square&labelColor=101820" alt="27 verified badges" />
+  <img src="https://img.shields.io/badge/verified_badges-28-38f8b7?style=flat-square&labelColor=101820" alt="28 verified badges" />
   <img src="https://img.shields.io/badge/groups-CNCF_%2F_AWS_%2F_HashiCorp_%2F_Microsoft-53d8ff?style=flat-square&labelColor=101820" alt="Credential groups" />
 </p>
 
 ### CNCF / Linux Foundation
 
 <p>
+  <a href="https://www.credly.com/badges/511b35fc-697e-4c5d-9b4d-fbbf5d784224/public_url"><img src="./assets/certifications/golden-kubestronaut.png" width="84" alt="Golden Kubestronaut" /></a>
   <a href="https://www.credly.com/users/bohyun-choi.35df1eae/badges/credly"><img src="./assets/certifications/kubestronaut.png?v=4" width="84" alt="Kubestronaut" /></a>
   <a href="https://www.credly.com/users/bohyun-choi.35df1eae/badges/credly"><img src="./assets/certifications/cka-certified-kubernetes-administrator.png" width="84" alt="CKA: Certified Kubernetes Administrator" /></a>
   <a href="https://www.credly.com/users/bohyun-choi.35df1eae/badges/credly"><img src="./assets/certifications/ckad-certified-kubernetes-application-developer.png" width="84" alt="CKAD: Certified Kubernetes Application Developer" /></a>
