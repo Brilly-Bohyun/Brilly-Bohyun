@@ -74,35 +74,6 @@
   <a href="https://www.credly.com/users/bohyun-choi.35df1eae/badges/credly"><img src="./assets/certifications/microsoft-certified-azure-fundamentals.png" width="84" alt="Microsoft Certified: Azure Fundamentals" /></a>
 </p>
 
-## Professional Experience
-
-<p>
-  <img src="https://img.shields.io/badge/production-GPU_Platforms-38f8b7?style=flat-square&labelColor=101820" alt="Production GPU platforms" />
-  <img src="https://img.shields.io/badge/enablement-AWS_%2B_AI_Workshops-53d8ff?style=flat-square&labelColor=101820" alt="AWS and AI workshops" />
-  <img src="https://img.shields.io/badge/operations-24%2F7_Data_Center-ffd166?style=flat-square&labelColor=101820" alt="24/7 data center operations" />
-</p>
-
-### `UCLIX` | NVIDIA SW Unit Engineer | Jan 2026 - Present
-
-- Support Kubernetes/Docker cluster design, GPU server setup, and Run:AI-based AI infrastructure deployments.
-- Build and validate air-gapped Run:AI environments, including RKE2 configuration and customer-facing deployment readiness.
-- Manage and troubleshoot Run:AI operations across a total of 250 GPU nodes.
-- Maintain monitoring, technical documentation, references, and customer PoC materials.
-
-### `NAEIL` | Program Manager & Cloud Engineer | Oct 2024 - Dec 2025
-
-- Designed and operated cloud/AI education programs for K-12, universities, and technical stakeholders.
-- Led a K-12 program for 80+ learners across 22 teams, covering proposal work, operations, troubleshooting, and technical mentoring.
-- Facilitated AWS Cloud Foundation, Bedrock, Culture of Innovation, and Working Backwards sessions.
-- Built Make AI automation tools for government announcement tracking and README generation for job seekers.
-
-### `AWS` | Data Center Operations Trainee | Jul 2024 - Oct 2024
-
-- Completed cross-facility training for AWS data center operations.
-- Diagnosed, tracked, and resolved component-level faults across server and network fleets.
-- Supported preventive maintenance, emergency break-fix, and 24/7 service continuity.
-- Studied AWS network topology, hardware operations, and physical-layer service security.
-
 ## Featured Projects
 
 <p>
