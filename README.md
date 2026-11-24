@@ -182,6 +182,12 @@
   <img src="https://img.shields.io/badge/Slack-4a154b?style=flat-square&logo=slack&logoColor=white" alt="Slack" />
 </p>
 
+## CNCF DevStats
+
+![CNCF DevStats for Brilly-Bohyun](https://devstats.app/?username=Brilly-Bohyun&theme=dark)
+
+[View CNCF ContribCard](https://contribcard.cncf.io/Brilly-Bohyun)
+
 ## GitHub Stats
 
 <p align="center">
